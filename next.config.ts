@@ -4,7 +4,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /* GitHub Pages static export */
   output: "export",
-  basePath: "/orqenza-studio",
+  basePath: "/orqenza",
   trailingSlash: true,
 
   images: {
